@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS crud_imagenes CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE crud_imagenes;
+
+CREATE TABLE IF NOT EXISTS images (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    file_path VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
